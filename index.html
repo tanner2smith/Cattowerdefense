@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>Cats vs Shrooms TD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="hud">
+      <div class="hud-item">💰 <span id="coins">0</span></div>
+      <div class="hud-item">❤️ <span id="lives">0</span></div>
+      <div class="hud-item">🌊 Wave <span id="wave">0</span></div>
+      <div class="hud-right">
+        <button id="btnStartWave">Start Wave</button>
+        <button id="btnSpeed">1x</button>
+        <button id="btnPause">⏸︎</button>
+      </div>
+    </div>
+    <div id="shop">
+      <div class="shop-title">Adopt a Cat (tap, then tap map)</div>
+      <div class="shop-items">
+        <button class="shop-btn" data-type="tabby">
+          🐱 Tabby<br>$75<br><small>Single target</small>
+        </button>
+        <button class="shop-btn" data-type="siamese">
+          🐈 Siamese<br>$120<br><small>Fast fire</small>
+        </button>
+      </div>
+      <div id="tip">Tip: Pinch-zoom is disabled. Use two fingers to scroll the page if needed.</div>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="overlay show">
+    <div class="card">
+      <h1>🐱🍄 Cats vs Shrooms TD</h1>
+      <p>Defend the yard! Place cats along the path to stop waves of pesky mushrooms.</p>
+      <ul class="legend">
+        <li>Tap a cat in the shop, then tap on grass to place.</li>
+        <li>Tap a placed cat to <b>Upgrade</b> or <b>Sell</b>.</li>
+        <li>Hit <b>Start Wave</b> to send mushrooms.</li>
+      </ul>
+      <button id="btnPlay">Play</button>
+    </div>
+  </div>
+
+  <div id="towerMenu" class="tower-menu hidden">
+    <div id="towerName">Cat</div>
+    <div class="row">
+      <button id="btnUpgrade">Upgrade ($<span id="upgradeCost">0</span>)</button>
+      <button id="btnSell">Sell ($<span id="sellValue">0</span>)</button>
+    </div>
+  </div>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
